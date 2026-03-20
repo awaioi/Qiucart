@@ -1,0 +1,634 @@
+/* 顶部导航栏 */
+.qsv-config-nav {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	height: 50px;
+	background: #ffffff;
+	border-bottom: 1px solid #d9dee8;
+	z-index: 999;
+}
+
+.qsv-config-nav-inner {
+	height: 100%;
+	max-width: 100%;
+	padding: 0 20px;
+	display: flex;
+	align-items: center;
+}
+
+.qsv-config-nav-back {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	color: #6b7685;
+	font-size: 13px;
+	text-decoration: none;
+	min-width: 56px;
+	margin-right: 18px;
+	transition: color 0.15s;
+}
+
+.qsv-config-nav-back:hover {
+	color: #1f62e8;
+	text-decoration: none;
+}
+
+.qsv-config-nav-title {
+	font-size: 16px;
+	font-weight: 600;
+	color: #243144;
+	margin: 0;
+	flex: 1;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	overflow: hidden;
+	white-space: nowrap;
+}
+
+.qsv-config-nav-product {
+	font-size: 14px;
+	font-weight: 400;
+	color: #6b7685;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.qsv-config-page {
+	background: #f4f5f8;
+	padding-top: 50px;
+	padding-bottom: 120px;
+}
+
+.qsv-config-page .qsv-sidebar {
+	top: 58px;
+}
+
+.qsv-config-page .qsv-main-config {
+	padding-left: 0;
+	padding-right: 0;
+}
+
+.qsv-config-page .qiucart-config-main {
+	margin: 0;
+}
+
+.qsv-config-page .qiucart-config-main > .col-xl-12 {
+	padding: 0;
+}
+
+.qsv-config-page .qiucart-config-main > .col-xl-12 > .card {
+	background: #ffffff;
+	border: 1px solid #d9dee8;
+	box-shadow: none;
+	margin-bottom: 0;
+}
+
+/* 主内容区 */
+
+.qsv-config-page .card-body {
+	padding: 0;
+}
+
+.qsv-config-page .qiucart-config-main > .col-xl-12 > .card:not(.qiucart-product-title-card) .card-body {
+	padding: 8px 16px 10px;
+}
+
+.qsv-config-page .configureproduct {
+	margin: 0;
+	padding: 14px 0;
+	align-items: flex-start;
+	border: 0 !important;
+	background: transparent !important;
+	box-shadow: none !important;
+	border-radius: 0 !important;
+}
+
+.qsv-config-page .qiucart-config-main .configureproduct + .configureproduct {
+	border-top: 1px solid #e5eaf2;
+}
+
+.qsv-config-page .qiucart-os-card {
+	padding: 14px 0 !important;
+	background: transparent !important;
+	border: 0 !important;
+	box-shadow: none !important;
+}
+
+.qsv-config-page .configureproduct > .col-md-2 {
+	flex: 0 0 120px;
+	max-width: 120px;
+	padding-right: 14px;
+}
+
+.qsv-config-page .configureproduct > .col-md-10,
+.qsv-config-page .configureproduct > .os-container {
+	flex: 0 0 calc(100% - 120px);
+	max-width: calc(100% - 120px);
+}
+
+.qsv-config-page .col-form-label {
+	padding-top: 6px;
+	margin-bottom: 0;
+	font-size: 14px;
+	line-height: 1.5;
+	font-weight: 600;
+	color: #4b5667;
+}
+
+.qsv-config-page .btn-group {
+	gap: 6px;
+	max-width: 100%;
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.qsv-config-page .btn-group .btn-sm,
+.qsv-config-page .btn-custom,
+.qsv-config-page label.btn-primary.mr-2 {
+	height: 38px;
+	line-height: 36px;
+	padding: 0 22px;
+	font-size: 14px;
+	font-weight: 600;
+	border: 0;
+	background: #e8ebf2 !important;
+	color: #506072 !important;
+	margin-bottom: 0;
+}
+
+.qsv-config-page .btn-group .btn-sm.active,
+.qsv-config-page .btn-custom.active,
+.qsv-config-page label.btn-primary.mr-2.active {
+	background: #1f62e8 !important;
+	color: #ffffff !important;
+}
+
+.qsv-config-page .btn-group .btn-sm:hover,
+.qsv-config-page .btn-custom:hover,
+.qsv-config-page label.btn-primary.mr-2:hover {
+	background: #dde2ed !important;
+	color: #445365 !important;
+}
+
+.qsv-config-page .btn-group .btn-sm.active:hover,
+.qsv-config-page .btn-custom.active:hover,
+.qsv-config-page label.btn-primary.mr-2.active:hover {
+	background: #1a56cc !important;
+	color: #ffffff !important;
+}
+
+.qsv-config-page .progress-container {
+	user-select: none;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-start;
+	align-items: flex-start;
+	width: calc(100% - 140px);
+	padding-top: 4px;
+	position: relative;
+}
+
+.qsv-config-page .configoption_range {
+	margin-top: 0;
+	margin-right: 0;
+	background: #dfe3ea !important;
+	height: 8px;
+	border-radius: 0 !important;
+	cursor: pointer;
+	width: 100%;
+	outline: none;
+	-webkit-appearance: none;
+}
+
+.qsv-config-page .configoption_range::-webkit-slider-thumb {
+	-webkit-appearance: none;
+	width: 10px;
+	height: 24px;
+	background-color: #ffffff;
+	border: 3px solid #1f62e8;
+	border-radius: 0;
+	cursor: pointer;
+}
+
+.qsv-config-page .configoption_range::-moz-range-thumb {
+	width: 10px;
+	height: 24px;
+	background-color: #ffffff;
+	border: 3px solid #1f62e8;
+	border-radius: 0;
+	cursor: pointer;
+}
+
+.qsv-config-page .slider-info {
+	font-size: 14px;
+	color: #5b6576;
+	margin-top: 8px;
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+	font-weight: 600;
+}
+
+.qsv-config-page .adjust-buttons {
+	margin-left: 14px;
+	display: flex;
+	align-items: center;
+	border: 1px solid #d9dee8;
+	background: #eceff5;
+	height: 40px;
+}
+
+.qsv-config-page .adjust-btn {
+	width: 36px;
+	height: 38px;
+	border: 0;
+	background: transparent;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	color: #8994a6;
+	font-size: 14px;
+}
+
+.qsv-config-page .adjust-btn:hover {
+	background: #dfe4ef;
+	color: #415369;
+}
+
+.qsv-config-page .adjust-btn.disabled,
+.qsv-config-page .adjust-btn.disabled:hover {
+	background: transparent;
+	color: #c0c7d4;
+	cursor: not-allowed;
+}
+
+.qsv-config-page .configoption_range_val {
+	width: 58px !important;
+	height: 38px !important;
+	border: 0 !important;
+	background: #ffffff !important;
+	text-align: center;
+	font-size: 14px !important;
+	font-weight: 700;
+	padding: 0 !important;
+}
+
+.qsv-config-page .os-container {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+	max-width: 100%;
+	padding: 0;
+}
+
+.qsv-config-page .os-card {
+	width: 190px;
+	border: 1px solid #d8dde8;
+	background: #f2f4f8;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.qsv-config-page .os-card:hover,
+.qsv-config-page .os-card.highlight,
+.qsv-config-page .os-card.active {
+	border-color: #1f62e8;
+	background: #ffffff;
+}
+
+.qsv-config-page .os-header {
+	padding: 0 12px;
+	height: 48px;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	border-bottom: 1px solid #dde1ea;
+	background: #e9edf3;
+}
+
+.qsv-config-page .os-card:hover .os-header,
+.qsv-config-page .os-card.highlight .os-header,
+.qsv-config-page .os-card.active .os-header {
+	background: #f4f7fc;
+}
+
+.qsv-config-page .os-name {
+	font-size: 14px;
+	color: #202833;
+	font-weight: 700;
+	line-height: 1;
+}
+
+.qsv-config-page .version-dropdown {
+	position: relative;
+	background: #f2f4f8;
+}
+
+.qsv-config-page .dropdown-btn {
+	height: 44px;
+	line-height: 44px;
+	padding: 0 12px;
+	font-size: 13px;
+	color: #8c97a8;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	cursor: pointer;
+	position: relative;
+}
+
+.qsv-config-page .os-card.active .dropdown-btn {
+	color: #546277;
+	background: #ffffff;
+}
+
+.qsv-config-page .dropdown-btn::after {
+	content: "";
+	position: absolute;
+	right: 12px;
+	top: 50%;
+	width: 7px;
+	height: 7px;
+	border-right: 2px solid #8f98a8;
+	border-bottom: 2px solid #8f98a8;
+	transform: translateY(-60%) rotate(45deg);
+}
+
+.qsv-config-page .dropdown-btn.active::after {
+	transform: translateY(-40%) rotate(-135deg);
+}
+
+.qsv-config-page .version-list {
+	display: none;
+	position: absolute;
+	top: 100%;
+	left: -1px;
+	right: -1px;
+	max-height: 208px;
+	overflow-y: auto;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	background: #ffffff;
+	border: 1px solid #d8dde8;
+	z-index: 30;
+}
+
+.qsv-config-page .version-list.show {
+	display: block;
+}
+
+.qsv-config-page .version-list li {
+	padding: 8px 12px;
+	font-size: 13px;
+	line-height: 1.4;
+	color: #5f6b7d;
+	cursor: pointer;
+}
+
+.qsv-config-page .version-list li:hover {
+	background: #f3f7ff;
+	color: #1f62e8;
+}
+
+.qsv-config-page .version-list li.active {
+	background: #1f62e8;
+	color: #ffffff;
+}
+
+.qsv-config-page .qiucart-cycle-row {
+	padding-top: 18px;
+	margin-top: 22px;
+	border-top: 1px solid #d7dce6;
+}
+
+.qsv-config-page .configoption_total {
+	position: fixed;
+	left: 294px;
+	right: 12px;
+	bottom: 0;
+	z-index: 120;
+}
+
+.qsv-config-page .bottom-total {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	min-height: 88px;
+	padding: 10px 22px;
+	background: rgba(255, 255, 255, 0.97);
+	border-top: 1px solid #dfe3ea;
+	box-shadow: 0 -4px 14px rgba(21, 31, 49, 0.08);
+}
+
+.qsv-config-page .price-display {
+	flex: 1;
+	min-width: 0;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 8px;
+}
+
+.qsv-config-page .price-title {
+	font-size: 16px;
+	font-weight: 600;
+	color: #2f3948;
+}
+
+.qsv-config-page .actual-price {
+	font-size: 24px;
+	font-weight: 700;
+	color: #ff2d2d;
+	line-height: 1;
+	display: inline-flex;
+	align-items: baseline;
+}
+
+.qsv-config-page .actual-price .currency {
+	font-size: 18px;
+	margin-right: 2px;
+}
+
+.qsv-config-page .actual-price .amount {
+	font-size: 28px;
+	font-weight: 700;
+}
+
+.qsv-config-page .discount-info {
+	font-size: 14px;
+	color: #8b95a6;
+}
+
+.qsv-config-page .bottom-total .price-note {
+	width: 100%;
+	font-size: 12px;
+	color: #8d97a8;
+	line-height: 1.5;
+	margin-top: 2px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	cursor: help;
+	max-width: 480px;
+}
+
+.qsv-config-page .bottom-total .price-note:hover {
+	white-space: normal;
+	overflow: visible;
+	position: relative;
+	z-index: 10;
+	background: rgba(255, 255, 255, 0.97);
+	padding: 4px 6px;
+	border-radius: 4px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+	max-width: none;
+}
+
+.qsv-config-page .price-actions {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	padding-left: 12px;
+	white-space: nowrap;
+}
+
+.qsv-config-page .summary-toggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	font-size: 14px;
+	color: #7a8698;
+	cursor: pointer;
+}
+
+.qsv-config-page .summary-toggle i {
+	transition: transform 0.2s ease;
+}
+
+.qsv-config-page .summary-toggle.active i {
+	transform: rotate(180deg);
+}
+
+.qsv-config-page #addToCartBtnTwo {
+	height: 40px;
+	padding: 0 26px;
+	background: #1f62e8 !important;
+	border: 0 !important;
+	color: #ffffff !important;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.qsv-config-page #addToCartBtnTwo:hover {
+	background: #194fbf !important;
+}
+
+.qsv-config-page .order-summary-panel {
+	position: fixed;
+	right: 28px;
+	bottom: 102px;
+	width: 520px;
+	max-height: 62vh;
+	overflow: auto;
+	background: #ffffff;
+	border: 1px solid #dfe3ea;
+	box-shadow: 0 10px 26px rgba(18, 31, 53, 0.16);
+	padding: 10px 12px 12px;
+	box-sizing: border-box;
+	transform: translateY(16px);
+	opacity: 0;
+	visibility: hidden;
+	transition: all 0.2s ease;
+	z-index: 121;
+}
+
+.qsv-config-page .order-summary-panel.show {
+	transform: translateY(0);
+	opacity: 1;
+	visibility: visible;
+}
+
+.qsv-config-page .ordersummary td {
+	border: 0 !important;
+	padding: 8px 6px !important;
+	font-size: 13px;
+	color: #4e5a6d;
+}
+
+.qsv-config-page .ordersummary .text-right {
+	color: #1f2c40;
+}
+
+.qsv-config-page .order-summary-panel .price-note {
+	margin-top: 8px;
+	padding-top: 8px;
+	border-top: 1px solid #e7ebf2;
+}
+
+@media (max-width: 991px) {
+	.qsv-config-nav-inner {
+		padding: 0 12px;
+	}
+
+	.qsv-config-nav-back {
+		margin-right: 12px;
+	}
+
+	.qsv-config-page {
+		padding-bottom: 130px;
+	}
+
+	.qsv-config-page .configureproduct > .col-md-2,
+	.qsv-config-page .configureproduct > .col-md-10,
+	.qsv-config-page .configureproduct > .os-container {
+		flex: 0 0 100%;
+		max-width: 100%;
+	}
+
+	.qsv-config-page .configureproduct > .col-md-2 {
+		padding-right: 0;
+		margin-bottom: 8px;
+	}
+
+	.qsv-config-page .progress-container {
+		width: calc(100% - 124px);
+	}
+
+	.qsv-config-page .configoption_total {
+		left: 8px;
+		right: 8px;
+	}
+
+	.qsv-config-page .bottom-total {
+		padding: 10px 12px;
+	}
+
+	.qsv-config-page .price-title {
+		font-size: 14px;
+	}
+
+	.qsv-config-page .actual-price {
+		font-size: 20px;
+	}
+
+	.qsv-config-page .actual-price .currency {
+		font-size: 16px;
+	}
+
+	.qsv-config-page .actual-price .amount {
+		font-size: 26px;
+	}
+
+	.qsv-config-page .order-summary-panel {
+		right: 12px;
+		left: 12px;
+		width: auto;
+		padding: 10px;
+	}
+}
